@@ -5,25 +5,31 @@ The backend of the system follows [the IDesign method](https://medium.com/nmc-te
 * Clients
   * **API:** The _CareTogether.Api_ project represents the primary (and currently, the only) client of the system. It is a backend-for-frontend that's narrowly focused on supporting the needs of the React single-page application UI. The API's job is to process HTTP requests, dispatch authenticated requests to the underlying managers, and generate HTTP responses based on the responses from the managers.
 * Managers
-  * **Approval Manager:** *TODO...*
-  * **Membership Manager:** *TODO...*
-  * **Referral Manager:** *TODO...*
+  * **Communications Manager**
+  * **Records Manager**
 * Engines
-  * **Policy Evaluation Engine:** *TODO...*
+  * **Authorization Engine**
+  * **Policy Evaluation Engine**
 * Resource Access/Resources
-  * **Communities Resource:** *TODO...*
-  * **Policies Resource:** *TODO...*
-  * **Profiles Resource:** *TODO...*
+  * **Accounts Resource**
+  * **Approvals Resource**
+  * **Communities Resource**
+  * **Directory Resource**
+  * **Goals Resource**
+  * **Notes Resource**
+  * **Policies Resource**
+  * **Referrals Resource**
 * Utilities
-  * **Multitenant Event Log:** *TODO...*
-  * **File Store:** *TODO...*
-  * **Object Store:** *TODO...*
+  * **Event Log**
+  * **File Store**
+  * **Object Store**
+  * **Telephony**
 
 ## Resiliency
 *TODO...*
 
 ## Security
-*TODO...*
+See [Security](Security)
 
 ## Verifiability
 *TODO...*
